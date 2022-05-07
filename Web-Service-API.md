@@ -1,5 +1,5 @@
 # Overview
-
+This is an API specification for usage in a GPU warehouse that allows users to access information about GPUs and where they are located, as well as adjust warehouse stock quantities.
 # Common Components
 ## Request Headers
 ### Authorization
